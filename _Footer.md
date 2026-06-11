@@ -1,0 +1,1 @@
+Autorzy: Natalia Foltyn, Błażej Gościniewicz
